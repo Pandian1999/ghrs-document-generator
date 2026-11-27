@@ -1,0 +1,517 @@
+{
+  "offer": {
+    "title": "Offer letter",
+    "fields": [
+      {
+        "id": "company",
+        "label": "Company / sponsor",
+        "type": "select",
+        "options": [
+          "Global",
+          "Zenith"
+        ],
+        "default": "Global",
+        "full": true
+      },
+      {
+        "id": "format",
+        "label": "Format",
+        "type": "select",
+        "options": [
+          "Non-SLDC",
+          "SLDC"
+        ],
+        "default": "Non-SLDC",
+        "companies": [
+          "Global"
+        ]
+      },
+      {
+        "id": "operation",
+        "label": "Operation / project",
+        "type": "operation",
+        "full": true
+      },
+      {
+        "id": "rig_no",
+        "label": "Rig No",
+        "type": "rig"
+      },
+      {
+        "id": "grade",
+        "label": "Grade",
+        "type": "select",
+        "options": [
+          "Junior",
+          "Senior"
+        ],
+        "default": "Junior"
+      },
+      {
+        "id": "ref_offer",
+        "label": "Reference no.",
+        "type": "reference",
+        "auto": true,
+        "readonly": true,
+        "full": true
+      },
+      {
+        "id": "offer_date",
+        "label": "Offer date",
+        "type": "date",
+        "default": "today"
+      },
+      {
+        "id": "name",
+        "label": "Employee name",
+        "full": true
+      },
+      {
+        "id": "passport",
+        "label": "Passport no."
+      },
+      {
+        "id": "nationality",
+        "label": "Nationality",
+        "type": "nationality"
+      },
+      {
+        "id": "position",
+        "label": "Position",
+        "full": true,
+        "type": "position"
+      },
+      {
+        "id": "basic",
+        "label": "Monthly basic salary (KD)",
+        "type": "amount"
+      },
+      {
+        "id": "ot",
+        "label": "Monthly fixed overtime (KD)",
+        "type": "amount"
+      },
+      {
+        "id": "off",
+        "label": "Monthly off-day basic salary (KD)",
+        "type": "amount",
+        "companies": [
+          "Zenith"
+        ]
+      },
+      {
+        "id": "fbasic",
+        "label": "Field break basic (KD, blank = same as basic)",
+        "type": "amount",
+        "optional": true,
+        "hint": "Used to calculate the SLDC payments.",
+        "companies": [
+          "Global"
+        ]
+      },
+      {
+        "id": "leave",
+        "label": "Accrued annual leave payment (KD)",
+        "type": "amount",
+        "auto": true,
+        "hint": "SLDC: leave blank = automatic. Non-SLDC: type the amount.",
+        "companies": [
+          "Global"
+        ]
+      },
+      {
+        "id": "indem",
+        "label": "Accrued indemnity payment (KD)",
+        "type": "amount",
+        "auto": true,
+        "optional_for": [
+          "SLDC"
+        ],
+        "hint": "Non-SLDC: own line in the document. SLDC: optional, added into the Articles 76 & 77 amount.",
+        "companies": [
+          "Global"
+        ]
+      },
+      {
+        "id": "art",
+        "label": "Articles 76 & 77 payment (KD)",
+        "type": "amount",
+        "auto": true,
+        "hint": "SLDC: leave blank = field break basic minus leave. Non-SLDC: type the amount.",
+        "companies": [
+          "Global"
+        ]
+      },
+      {
+        "id": "city",
+        "label": "Air travel city (field break)",
+        "full": true,
+        "companies": [
+          "Global"
+        ]
+      }
+    ]
+  },
+  "contract": {
+    "title": "Employment contract",
+    "fields": [
+      {
+        "id": "company",
+        "label": "Company / sponsor",
+        "type": "select",
+        "options": [
+          "Global",
+          "Zenith"
+        ],
+        "default": "Global",
+        "full": true
+      },
+      {
+        "id": "format",
+        "label": "Format",
+        "type": "select",
+        "options": [
+          "Non-SLDC",
+          "SLDC"
+        ],
+        "default": "Non-SLDC",
+        "companies": [
+          "Global"
+        ]
+      },
+      {
+        "id": "operation",
+        "label": "Operation / project",
+        "type": "operation",
+        "full": true
+      },
+      {
+        "id": "rig_no",
+        "label": "Rig No",
+        "type": "rig"
+      },
+      {
+        "id": "grade",
+        "label": "Grade",
+        "type": "select",
+        "options": [
+          "Junior",
+          "Senior"
+        ],
+        "default": "Junior"
+      },
+      {
+        "id": "ref_contract",
+        "label": "Reference no.",
+        "type": "reference",
+        "auto": true,
+        "readonly": true,
+        "full": true
+      },
+      {
+        "id": "contract_date",
+        "label": "Contract date",
+        "type": "date",
+        "default": "today",
+        "companies": [
+          "Global"
+        ]
+      },
+      {
+        "id": "name",
+        "label": "Employee name",
+        "full": true
+      },
+      {
+        "id": "passport",
+        "label": "Passport no."
+      },
+      {
+        "id": "nationality",
+        "label": "Nationality",
+        "type": "nationality"
+      },
+      {
+        "id": "position",
+        "label": "Position",
+        "type": "position",
+        "full": true
+      },
+      {
+        "id": "project",
+        "label": "Project",
+        "companies": [
+          "Global"
+        ]
+      },
+      {
+        "id": "basic",
+        "label": "Monthly basic salary (KD)",
+        "type": "amount"
+      },
+      {
+        "id": "ot",
+        "label": "Monthly fixed overtime (KD)",
+        "type": "amount"
+      },
+      {
+        "id": "off",
+        "label": "Monthly off-day basic salary (KD)",
+        "type": "amount",
+        "companies": [
+          "Zenith"
+        ]
+      },
+      {
+        "id": "fbasic",
+        "label": "Field break basic (KD, blank = same as basic)",
+        "type": "amount",
+        "optional": true,
+        "hint": "Used to calculate the SLDC payments.",
+        "companies": [
+          "Global"
+        ]
+      },
+      {
+        "id": "leave",
+        "label": "Accrued annual leave payment (KD)",
+        "type": "amount",
+        "auto": true,
+        "hint": "SLDC: leave blank = automatic. Non-SLDC: type the amount.",
+        "companies": [
+          "Global"
+        ]
+      },
+      {
+        "id": "indem",
+        "label": "Accrued indemnity payment (KD)",
+        "type": "amount",
+        "auto": true,
+        "optional_for": [
+          "SLDC"
+        ],
+        "hint": "Non-SLDC: own line in the document. SLDC: optional, added into the Articles 76 & 77 amount.",
+        "companies": [
+          "Global"
+        ]
+      },
+      {
+        "id": "art",
+        "label": "Articles 76 & 77 payment (KD)",
+        "type": "amount",
+        "auto": true,
+        "hint": "SLDC: leave blank = field break basic minus leave. Non-SLDC: type the amount.",
+        "companies": [
+          "Global"
+        ]
+      },
+      {
+        "id": "city",
+        "label": "Air travel city (field break)",
+        "full": true,
+        "companies": [
+          "Global"
+        ]
+      },
+      {
+        "id": "mob_from",
+        "label": "Mobilization from",
+        "companies": [
+          "Global"
+        ]
+      },
+      {
+        "id": "dem_to",
+        "label": "Demobilization to",
+        "companies": [
+          "Global"
+        ]
+      },
+      {
+        "id": "mob",
+        "label": "Mobilization from",
+        "type": "text",
+        "default": "Kuwait",
+        "companies": [
+          "Zenith"
+        ]
+      },
+      {
+        "id": "dem",
+        "label": "Demobilization to",
+        "type": "text",
+        "default": "Kuwait",
+        "companies": [
+          "Zenith"
+        ]
+      },
+      {
+        "id": "rr",
+        "label": "R&R destination",
+        "type": "text",
+        "companies": [
+          "Zenith"
+        ]
+      }
+    ]
+  },
+  "amendment": {
+    "title": "Contract amendment",
+    "fields": [
+      {
+        "id": "company",
+        "label": "Company / sponsor",
+        "type": "select",
+        "options": [
+          "Global"
+        ],
+        "default": "Global",
+        "full": true,
+        "companies": [
+          "Global"
+        ]
+      },
+      {
+        "id": "format",
+        "label": "Format",
+        "type": "select",
+        "options": [
+          "Non-SLDC",
+          "SLDC"
+        ],
+        "default": "Non-SLDC",
+        "companies": [
+          "Global"
+        ]
+      },
+      {
+        "id": "operation",
+        "label": "Operation / project",
+        "type": "operation",
+        "full": true
+      },
+      {
+        "id": "rig_no",
+        "label": "Rig No",
+        "type": "rig"
+      },
+      {
+        "id": "grade",
+        "label": "Grade",
+        "type": "select",
+        "options": [
+          "Junior",
+          "Senior"
+        ],
+        "default": "Junior"
+      },
+      {
+        "id": "ref_amend",
+        "label": "Amendment reference no.",
+        "type": "reference",
+        "auto": true,
+        "readonly": true,
+        "full": true
+      },
+      {
+        "id": "eff_date",
+        "label": "Amendment effective date",
+        "type": "date",
+        "default": "today"
+      },
+      {
+        "id": "name",
+        "label": "Employee name",
+        "full": true
+      },
+      {
+        "id": "orig_ref",
+        "label": "Original contract reference no.",
+        "full": true,
+        "default_by_format": {
+          "Non-SLDC": "GHRS/Contract/103/2026/001",
+          "SLDC": "GHRS/Contract/801/2026/001"
+        },
+        "companies": [
+          "Global"
+        ]
+      },
+      {
+        "id": "orig_date",
+        "label": "Original contract date",
+        "type": "date"
+      },
+      {
+        "id": "position",
+        "label": "Position",
+        "type": "position",
+        "full": true
+      },
+      {
+        "id": "project",
+        "label": "Project"
+      },
+      {
+        "id": "basic",
+        "label": "Monthly basic salary (KD)",
+        "type": "amount"
+      },
+      {
+        "id": "ot",
+        "label": "Monthly fixed overtime (KD)",
+        "type": "amount"
+      },
+      {
+        "id": "fbasic",
+        "label": "Field break basic (KD, blank = same as basic)",
+        "type": "amount",
+        "optional": true,
+        "hint": "Used to calculate the SLDC payments.",
+        "companies": [
+          "Global"
+        ]
+      },
+      {
+        "id": "leave",
+        "label": "Accrued annual leave payment (KD)",
+        "type": "amount",
+        "auto": true,
+        "hint": "SLDC: leave blank = automatic. Non-SLDC: type the amount.",
+        "companies": [
+          "Global"
+        ]
+      },
+      {
+        "id": "indem",
+        "label": "Accrued indemnity payment (KD)",
+        "type": "amount",
+        "auto": true,
+        "optional_for": [
+          "SLDC"
+        ],
+        "hint": "Non-SLDC: own line in the document. SLDC: optional, added into the Articles 76 & 77 amount.",
+        "companies": [
+          "Global"
+        ]
+      },
+      {
+        "id": "art",
+        "label": "Articles 76 & 77 payment (KD)",
+        "type": "amount",
+        "auto": true,
+        "hint": "SLDC: leave blank = field break basic minus leave. Non-SLDC: type the amount.",
+        "companies": [
+          "Global"
+        ]
+      },
+      {
+        "id": "city",
+        "label": "Air travel city (field break)",
+        "full": true,
+        "companies": [
+          "Global"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+ "Senior": [
+  "Senior Toolpusher",
+  "Night Toolpusher",
+    "Rig Site Material Man",
+  "Driller",
+  "Assistant Driller",
+  "Drilling Safety Officer",
+  "Rig Mechanic",
+  "Rig Electrician",
+  "Store Keeper",
+  "Instrument Technician"
+ ],
+ "Junior": [
+  "Rig Medic",
+  "Derrickman",
+  "Floorman",
+  "Roustabout",
+  "Mech/Elect Helper",
+    "Rig Site Material Man",
+  "Front End Operator",
+  "Crew Bus Driver",
+  "Ambulance Driver",
+  "Pickup Driver",
+  "Painter/Sandblaster",
+  "Welder",
+  "Crane Operator",
+  "Junior Mechanic",
+  "Junior Electrician",
+  "Ambulance/Crew/Light Driver"
+ ]
+}

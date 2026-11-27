@@ -1,0 +1,11 @@
+{
+ "_help": "Automatic payments. Variables: basic, ot, total (basic+ot), fbasic (field break basic; = basic if left blank), leave_days (annual leave days of the grade), and any payment already calculated or typed above it (leave, indem). Operators: + - * / ( ). Results are rounded to 3 decimals. A format with no rules (Non-SLDC) has no automatic amounts: type them in.",
+ "leave_days": {"Senior": 5, "Junior": 8},
+ "rules": {
+  "SLDC": {
+   "Senior": {"leave": "fbasic * leave_days / 26", "art": "fbasic - leave"},
+   "Junior": {"leave": "fbasic * leave_days / 26", "art": "fbasic - leave"}
+  },
+  "Non-SLDC": {}
+ }
+}
